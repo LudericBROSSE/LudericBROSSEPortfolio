@@ -1,310 +1,261 @@
-<!DOCTYPE html> 
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <title>Portfolio Luderic Brosse</title>
-    <!-- CSS de Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- JS de Bootstrap -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link href="style.css" rel="stylesheet" type="text/css" />
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title.index">Portfolio Luderic Brosse</title>
+  <meta name="description" content="Actuellement en recherche de stage de fin d'année pour mettre mes compétences en administration réseaux au service de votre infrastructure.">
+  <meta name="author" content="Luderic BROSSE">
+  <meta name="theme-color" content="#1f242d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='#1f242d'/%3E%3Ctext x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='#00eeff'%3ELB%3C/text%3E%3C/svg%3E">
+
+  <!-- Thème posé avant l'affichage (évite le flash) + classe "js" pour les animations -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/theme.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
 <body>
-  <section class="header">
-    <header class="header">
-      <a href="#" class="logo">Portfolio</a>
-      <i class='bx bx-menu' id="menu-icon"></i>
-      <nav class="navbar">
-        <a href="#home" class="active">Accueil</a>
-        <a href="#Qui_suis_je">Qui suis-je?</a>
-        <a href="#Mon_parcours">Mon parcours</a>
-        <a href="#portfolio"> Mon portfolio</a>
-        <a href="#Contact">Me contacter</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+</svg>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">Portfolio</a>
+      <nav id="navbar" class="navbar" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <a href="#home" class="active" data-i18n="nav.home">Accueil</a>
+        <a href="#Qui_suis_je" data-i18n="nav.about">Qui suis-je?</a>
+        <a href="#Mon_parcours" data-i18n="nav.journey">Mon parcours</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Mon portfolio</a>
+        <a href="#Contact" data-i18n="nav.contact">Me contacter</a>
       </nav>
-    </header>
-  </section>
-<section class="home" id="home">
-    <div class="home-content">
-        <h1>Bienvenue ! Moi c'est</h1>
-        <h1><span>Luderic BROSSE</span></h1>
-        <h2>Étudiant en <span>BUT Réseaux & Télécoms</span></h2>
-        <p>Actuellement en recherche de stage de fin d'année pour mettre mes compétences en administration réseaux au service de votre infrastructure.</p>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:ui.lang">
+          <button type="button" data-lang-btn="fr" aria-pressed="true" lang="fr">FR</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
         </div>
-    <div class="home-img-cerlce">
-        <img src="photo_PRO.jpg" alt="Luderic Brosse"> </div>
-</section>
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false"
+                aria-label="Basculer le thème clair / sombre" data-i18n-attr="aria-label:ui.theme;title:ui.theme" title="Basculer le thème clair / sombre">
+          <svg class="icon icon-moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><svg class="icon icon-sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-icon" aria-controls="navbar" aria-expanded="false"
+                aria-label="Ouvrir ou fermer le menu" data-i18n-attr="aria-label:ui.menu">
+          <svg class="icon icon-open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon icon-close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-<section class="Qui_suis_je" id="Qui_suis_je">
-    <div class="title">
-        <h2 class="title-text">Qui suis-je ?</h2>
-    </div>
-    <div class="about-content">
-        <div class="about-text">
-            <p>Étudiant passionné par les systèmes d'information, je combine rigueur technique et curiosité. Originaire de Polynésie, mon parcours m'a appris l'autonomie et la capacité d'adaptation.</p>
-            
-            <div class="stage-highlight" style="border-left: 4px solid var(--main-color); padding-left: 15px; margin-top: 20px;">
-                <h4 style="color: var(--main-color);">Objectif Stage</h4>
-                <p>Je recherche une immersion professionnelle de [X] semaines dès [Mois] pour approfondir mes acquis en cybersécurité et déploiement réseau.</p>
+  <main id="main">
+
+    <!-- ===================== ACCUEIL ===================== -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="home-content" data-reveal>
+          <h1>
+            <span class="hero__kicker" data-i18n="hero.kicker">Bienvenue ! Moi c'est</span>
+            <span class="hero__name">Luderic BROSSE</span>
+          </h1>
+          <p class="hero__role" data-i18n="hero.role">Étudiant en <span>BUT Réseaux &amp; Télécoms</span></p>
+          <p class="hero__intro" data-i18n="hero.intro">Actuellement en recherche de stage de fin d'année pour mettre mes compétences en administration réseaux au service de votre infrastructure.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#portfolio"><span data-i18n="nav.portfolio">Mon portfolio</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn--ghost" href="assets/docs/CV_Luderic_BROSSE.pdf" target="_blank" rel="noopener"><span data-i18n="ui.cv">Mon CV</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+        <div class="hero__photo" data-reveal style="--reveal-delay:.15s">
+          <img src="assets/img/photo-pro.webp" width="612" height="816" alt="Luderic Brosse"
+               data-i18n-attr="alt:alt.photoPro" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== QUI SUIS-JE (1) ===================== -->
+    <section class="section section--alt Qui_suis_je" id="Qui_suis_je">
+      <div class="container">
+        <h2 class="section-title" data-i18n="about.title" data-reveal>Qui suis-je ?</h2>
+        <div class="about">
+          <div class="about__text" data-reveal>
+            <p data-i18n="about.p1">Étudiant passionné par les systèmes d'information, je combine rigueur technique et curiosité. Originaire de Polynésie, mon parcours m'a appris l'autonomie et la capacité d'adaptation.</p>
+            <div class="callout stage-highlight">
+              <h3 data-i18n="about.goal.title">Objectif Stage</h3>
+              <p data-i18n="about.goal.text">Je recherche une immersion professionnelle de [X] semaines dès [Mois] pour approfondir mes acquis en cybersécurité et déploiement réseau.</p>
             </div>
+          </div>
+          <div class="about__media about__media--contain" data-reveal style="--reveal-delay:.1s">
+            <img src="assets/img/photo-portrait.webp" width="700" height="745" alt="Portrait" loading="lazy"
+                 data-i18n-attr="alt:alt.portrait">
+          </div>
         </div>
-        <div class="about-img">
-            <img src="photo_qui_suis_je.jpg" alt="Portrait">
-        </div>
-    </div>
-</section>
-  <section class="Qui_suis_je" id="Qui_suis_je">
-    <div class="title">
-      <h2 class="title-text">Qui suis-je?</h2>
-    </div>
-    <div class="about-content">
-        <div class="about-text">
-          <p>Je suis Luderic BROSSE, étudiant en première année de BUT Réseaux et Télécommunications. 
-            Passionné par l'informatique depuis mon plus jeune âge, j'ai développée des compétences en 
-            autodidacte, en particulier en programmation. Originaire de la Polynésie Française, 
-            j'ai toujours été fasciné par les technologies, devenant un pionnier dans mon environnement 
+      </div>
+    </section>
+
+    <!-- ===================== QUI SUIS-JE (2) ===================== -->
+    <!-- NB : second bloc « Qui suis-je? » conservé tel quel (doublon à fusionner lors de la refonte des textes) -->
+    <section class="section Qui_suis_je" id="Qui_suis_je_2" aria-labelledby="about2-title">
+      <div class="container">
+        <h2 class="section-title" id="about2-title" data-i18n="about.title2" data-reveal>Qui suis-je?</h2>
+        <div class="about about--reverse">
+          <div class="about__text" data-reveal>
+            <p data-i18n="about2.p1">Je suis Luderic BROSSE, étudiant en première année de BUT Réseaux et Télécommunications.
+            Passionné par l'informatique depuis mon plus jeune âge, j'ai développée des compétences en
+            autodidacte, en particulier en programmation. Originaire de la Polynésie Française,
+            j'ai toujours été fasciné par les technologies, devenant un pionnier dans mon environnement
             local.</p>
-          <br>
-          <p>En dehors de mes études, j'aime voyager en mer et faire de la plonger sous-marine, des 
-            passions que j'ai cultivées grâce à mes expériences en Polynésie. J'ai également un grand 
+            <p data-i18n="about2.p2">En dehors de mes études, j'aime voyager en mer et faire de la plonger sous-marine, des
+            passions que j'ai cultivées grâce à mes expériences en Polynésie. J'ai également un grand
             intérêt pour les animaux, transmis par mon père.</p>
-          <br><p>Curieux, passionné et déterminé, je cherche toujours à relever de nouveaux défis et 
+            <p data-i18n="about2.p3">Curieux, passionné et déterminé, je cherche toujours à relever de nouveaux défis et
             à apprendre de nouvelles compétences.</p>
-        </div>
-        <div class="about-img">
-            <img src="photochien.jpg" alt="photo disponible">
-        </div>
-    </div>
-</section>
-<section class="Mon_parcours" id="Mon_parcours">
-  <div class="title">
-    <h2 class="title-text">Mon parcours</h2>
-  </div>
-  <div class="content">
-    <p>Actuellement étudiant en première année de BUT Réseaux et Télécommunications, je me spécialise 
-      dans le développement et l'administration des réseaux. Depuis mon enfance, l'informatique me 
-      passionne, et j'ai cultivé cette passion en autodidacte, notamment dans le domaine de la 
-      programmation. Originaire de la Polynésie Française, j'ai eu l'opportunité d'explorer cet 
-      univers technologique dans un environnement où peu de personnes étaient qualifiées, ce qui 
-      m'a permis de devenir un pionnier auprès de mes pairs.</p> 
-    <p>Après l'obtention de mon BAC STI2D, option <a class="SIN" href="https://oniseptv.onisep.fr/video/bac-techno-sti2d-specialite-systeme-dinformation-et-numerique-sin" >Système d'Information et Numérique </a>(SIN), j'ai 
-        choisi de poursuivre mes études en BUT Réseaux et Télécommunications pour approfondir mes 
-        connaissances, en particulier dans le domaine de la cybersécurité et des infrastructures 
-        réseaux. Mon parcours a été marqué par un redoublement, une expérience qui m'a permis de 
-        découvrir ma passion pour la création et l'administration des réseaux.</p> 
-    <p>En dehors de mes études, je suis passionné par les voyages en mer et la plongée sous-marine, 
-      des activités que j'ai découvertes en Polynésie et qui occupent une place importante dans ma vie.
-       J'ai également un intérêt marqué pour les animaux, une passion que j'ai héritée de mon père.</p>
-    <p>Curieux, passionné et déterminé, je suis constamment à la recherche de nouveaux défis et 
-      d'opportunités d'apprentissage. C'est pourquoi je suis particulièrement intéressé par une 
-      lternance dans le domaine des infrastructures de réseaux, tout en étant ouvert à des missions 
-      de développement. Mon portfolio témoigne de mon parcours et de ma volonté de progresser dans ce 
-      domaine.</p>
-  </div>
-  <br>
-  <div class="timeline">
-    <div class="timeline-content">
-      <div class="content">
-        <h3>2022-2023</h3>
-        <p>Baccalauréat STI2D, spécialité SIN, mention Assez Bien, Lycée AMJ Uturoa Polynésie Française</p>
-      </div>
-    </div>
-    <div class="timeline-content">
-      <div class="content">
-        <h3>2023-2024</h3>
-        <p>1er année au BUT R&T soldée par un redoublement , IUT de Nice cote d'azur antennes de Valbonnes</p>
-      </div>
-    </div>
-    <div class="timeline-content">
-      <div class="content">
-        <h3>2024-2027</h3>
-        <p>BUT Réseaux et Télécommunications, IUT de Nice cote d'azur antennes de Valbonnes</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="portfolio" id="portfolio">
-  <div class="title">
-    <h2 class="title-text">Mon portfolio</h2>
-  </div>
-   <h3 class="warning">suite a qu'elle que probleme avec mon java Script la visualisation de mes projet est indisponible (cliquable mais indisponible) ce sera reparer dans les plus bref délais Cordialement Luderic BROSSE </h3>
-  <div class="container text-center mt-5">
-    <!-- Première image avec titre et description -->
-    <div class="portfolio-item">
-      <img src="Reseaux.jpg" alt="Cliquer pour ouvrir" class="clickable-image img-fluid" data-bs-toggle="modal" data-bs-target="#imageModal1">
-      <div class="portfolio-caption">
-        <h2>En Réseaux</h2>
-        <p>Ici vous retrouverez tous mes projets réaliser dans la confection et l'administration de <span>réseaux</span></p>
-      </div>
-    </div>
-  </div>
-
-  <div class="container text-center mt-5">
-    <!-- Deuxième image avec titre et description -->
-    <div class="portfolio-item">
-      <img src="info.jpg" alt="Cliquer pour ouvrir" class="clickable-image img-fluid" data-bs-toggle="modal" data-bs-target="#imageModal2">
-      <div class="portfolio-caption">
-        <h2>En Développerment</h2>
-        <p>Ici vous aller retrouver tous les <span>site</span> et les petits <span>script</span> que j'ai réaliser jusqu'a maintenant</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="container text-center mt-5">
-    <!-- Troisième image avec titre et description -->
-    <div class="portfolio-item">
-      <img src="telecom.jpg" alt="Cliquer pour ouvrir" class="clickable-image img-fluid" data-bs-toggle="modal" data-bs-target="#imageModal3">
-      <div class="portfolio-caption">
-        <h2>En Télécommunications</h2>
-        <p>Ici vous aller retrouver tous les projet réaliser dans le domaine de la <span>Télécommunications</span></p>
-      </div>
-    </div>
-  </div>
-
-<!-- Modal 1 -->
-<div class="modal fade" id="imageModal1" tabindex="-1" aria-labelledby="imageModalLabel1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="imageModalLabel1">Galerie d'images</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <div id="carouselExample1" class="carousel slide" data-bs-ride="false" data-bs-interval="false"> <!-- Désactivation complète -->
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <div class="d-flex w-100">
-                <div class="carousel-caption">
-                  <h5>Titre Image 1 Carrousel</h5>
-                  <p>Description courte Image 1 Carrousel</p>
-                </div>
-                <img src="lan.jpg" class="d-block" alt="Image 1">
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="d-flex w-100">
-                <div class="carousel-caption">
-                  <h5>Titre Image 2 Carrousel</h5>
-                  <p>Description courte Image 2 Carrousel</p>
-                </div>
-                <img src="info.jpg" class="d-block" alt="Image 2">
-              </div>
-            </div>
           </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample1" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#carouselExample1" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-  <!-- Modal 2 -->
-  <div class="modal fade" id="imageModal2" tabindex="-1" aria-labelledby="imageModalLabel2" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="imageModalLabel2">Galerie d'images</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body">
-          <div id="carouselExample2" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src="lan.jpg" class="d-block w-100" alt="Image 1">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Titre Image 1 Carrousel</h5>
-                  <p>Description courte Image 1 Carrousel</p>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img src="info.jpg" class="d-block w-100" alt="Image 2">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Titre Image 2 Carrousel</h5>
-                  <p>Description courte Image 2 Carrousel</p>
-                </div>
-              </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample2" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample2" data-bs-slide="next">
-              <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            </button>
+          <div class="about__media" data-reveal style="--reveal-delay:.1s">
+            <img src="assets/img/photo-chien.webp" width="700" height="933" alt="Luderic Brosse avec son chien" loading="lazy"
+                 data-i18n-attr="alt:alt.chien">
           </div>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <!-- Modal 3 -->
-  <div class="modal fade" id="imageModal3" tabindex="-1" aria-labelledby="imageModalLabel3" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="imageModalLabel3">Galerie d'images</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    <!-- ===================== PARCOURS ===================== -->
+    <section class="section section--alt Mon_parcours" id="Mon_parcours">
+      <div class="container">
+        <h2 class="section-title" data-i18n="journey.title" data-reveal>Mon parcours</h2>
+        <div class="prose content" data-reveal>
+          <p data-i18n="journey.p1">Actuellement étudiant en première année de BUT Réseaux et Télécommunications, je me spécialise
+          dans le développement et l'administration des réseaux. Depuis mon enfance, l'informatique me
+          passionne, et j'ai cultivé cette passion en autodidacte, notamment dans le domaine de la
+          programmation. Originaire de la Polynésie Française, j'ai eu l'opportunité d'explorer cet
+          univers technologique dans un environnement où peu de personnes étaient qualifiées, ce qui
+          m'a permis de devenir un pionnier auprès de mes pairs.</p>
+          <p data-i18n="journey.p2">Après l'obtention de mon BAC STI2D, option <a class="SIN" href="https://oniseptv.onisep.fr/video/bac-techno-sti2d-specialite-systeme-dinformation-et-numerique-sin" target="_blank" rel="noopener">Système d'Information et Numérique </a>(SIN), j'ai
+            choisi de poursuivre mes études en BUT Réseaux et Télécommunications pour approfondir mes
+            connaissances, en particulier dans le domaine de la cybersécurité et des infrastructures
+            réseaux. Mon parcours a été marqué par un redoublement, une expérience qui m'a permis de
+            découvrir ma passion pour la création et l'administration des réseaux.</p>
+          <p data-i18n="journey.p3">En dehors de mes études, je suis passionné par les voyages en mer et la plongée sous-marine,
+          des activités que j'ai découvertes en Polynésie et qui occupent une place importante dans ma vie.
+          J'ai également un intérêt marqué pour les animaux, une passion que j'ai héritée de mon père.</p>
+          <p data-i18n="journey.p4">Curieux, passionné et déterminé, je suis constamment à la recherche de nouveaux défis et
+          d'opportunités d'apprentissage. C'est pourquoi je suis particulièrement intéressé par une
+          lternance dans le domaine des infrastructures de réseaux, tout en étant ouvert à des missions
+          de développement. Mon portfolio témoigne de mon parcours et de ma volonté de progresser dans ce
+          domaine.</p>
         </div>
-        <div class="modal-body">
-          <div id="carouselExample3" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src="lan.jpg" class="d-block w-100" alt="Image 1">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Titre Image 1 Carrousel</h5>
-                  <p>Description courte Image 1 Carrousel</p>
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img src="info.jpg" class="d-block w-100" alt="Image 2">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Titre Image 2 Carrousel</h5>
-                  <p>Description courte Image 2 Carrousel</p>
-                </div>
-              </div>
+
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <article class="timeline__card">
+              <h3>2022-2023</h3>
+              <p data-i18n="journey.t1">Baccalauréat STI2D, spécialité SIN, mention Assez Bien, Lycée AMJ Uturoa Polynésie Française</p>
+            </article>
+          </li>
+          <li class="timeline__item" data-reveal style="--reveal-delay:.1s">
+            <article class="timeline__card">
+              <h3>2023-2024</h3>
+              <p data-i18n="journey.t2">1er année au BUT R&amp;T soldée par un redoublement , IUT de Nice cote d'azur antennes de Valbonnes</p>
+            </article>
+          </li>
+          <li class="timeline__item" data-reveal style="--reveal-delay:.2s">
+            <article class="timeline__card">
+              <h3>2024-2027</h3>
+              <p data-i18n="journey.t3">BUT Réseaux et Télécommunications, IUT de Nice cote d'azur antennes de Valbonnes</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title" data-i18n="portfolio.title" data-reveal>Mon portfolio</h2>
+
+        <!-- Message d'origine conservé mais masqué : le bug JS qu'il signale est corrigé. -->
+        <h3 class="warning" hidden>suite a qu'elle que probleme avec mon java Script la visualisation de mes projet est indisponible (cliquable mais indisponible) ce sera reparer dans les plus bref délais Cordialement Luderic BROSSE </h3>
+
+        <div class="cards">
+          <article class="card portfolio-item" data-reveal>
+            <div class="card__media"><img src="assets/img/reseaux.webp" width="740" height="420" alt="" loading="lazy"></div>
+            <div class="card__body portfolio-caption">
+              <h3 class="card__title"><a class="card__link" href="projets-reseaux.html" data-i18n="card.reseaux.title">En Réseaux</a><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></h3>
+              <p data-i18n="card.reseaux.text">Ici vous retrouverez tous mes projets réaliser dans la confection et l'administration de <span>réseaux</span></p>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample3" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample3" data-bs-slide="next">
-              <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            </button>
+          </article>
+
+          <article class="card portfolio-item" data-reveal style="--reveal-delay:.1s">
+            <div class="card__media"><img src="assets/img/developpement.webp" width="1000" height="667" alt="" loading="lazy"></div>
+            <div class="card__body portfolio-caption">
+              <h3 class="card__title"><a class="card__link" href="projets-developpement.html" data-i18n="card.dev.title">En Développerment</a><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></h3>
+              <p data-i18n="card.dev.text">Ici vous aller retrouver tous les <span>site</span> et les petits <span>script</span> que j'ai réaliser jusqu'a maintenant</p>
+            </div>
+          </article>
+
+          <article class="card portfolio-item" data-reveal style="--reveal-delay:.2s">
+            <div class="card__media"><img src="assets/img/telecom.webp" width="474" height="266" alt="" loading="lazy"></div>
+            <div class="card__body portfolio-caption">
+              <h3 class="card__title"><a class="card__link" href="projets-telecom.html" data-i18n="card.telecom.title">En Télécommunications</a><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></h3>
+              <p data-i18n="card.telecom.text">Ici vous aller retrouver tous les projet réaliser dans le domaine de la <span>Télécommunications</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section--alt Contact" id="Contact">
+      <div class="container">
+        <h2 class="section-title" data-i18n="contact.title" data-reveal>Me contacter</h2>
+        <div class="contact-card contact-info" data-reveal>
+          <h3 data-i18n="contact.info">Informations de contact</h3>
+          <a class="contact-phone" href="tel:+33658503041"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><span>+33 6 58 50 30 41</span></a>
+          <div class="social-icons">
+        <div class="social insta"><a href="https://www.instagram.com/luderic_brosse_/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></div>
+        <div class="social linkedin"><a href="https://www.linkedin.com/in/ludericbrosse/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></a></div>
+        <div class="social mail"><a href="mailto:proludericbrosse@gmail.com" aria-label="E-mail"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></a></div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
+  </main>
 
-</section>
-
-<section class="Contact" id="Contact">
-  <div class="title">
-    <h2 class="title-text">Me contacter</h2>
-  </div>
-  <div class="contact-content">
-    <div class="contact-info">
-      <h2>Informations de contact</h2>
-      <p><i class='bx bx-phone-call'></i> +33 6 58 50 30 41</p>
-      <div class="social-icons">
-        <div class="icon insta"><a href="https://www.instagram.com/luderic_brosse_/" target="_blank"><i class='bx bxl-instagram'></i></a></div>
-        <div class="icon linkedin"><a href="https://www.linkedin.com/in/ludericbrosse/" target="_blank"><i class='bx bxl-linkedin'></i></a></div>
-        <div class="icon mail"><a href="mailto:proludericbrosse@gmail.com" target="_blank"><i class='bx bx-envelope'></i></a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-    <footer class="footer">
+  <footer class="footer">
+    <div class="container footer__inner">
       <div class="footer-text">
-        <p>Copyright &copy; 2024 par Luderic BROSSE</p>
+        <p data-i18n="footer.copy">Copyright &copy; 2024 par Luderic BROSSE</p>
       </div>
-    </footer>
+    </div>
+  </footer>
 
-<script src="Java_ma_page.js"></script>
+  <button type="button" class="icon-btn to-top" aria-label="Revenir en haut" data-i18n-attr="aria-label:ui.toTop"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg></button>
 </body>
+</html>

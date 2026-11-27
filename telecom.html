@@ -1,129 +1,155 @@
-<!DOCTYPE html> 
-  <head>
-    <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Portfolio Luderic Brosse</title>
-    <!-- CSS de Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- JS de Bootstrap -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- CSS Icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <!-- CSS personnalisé -->
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <link rel="icon" href="logo.webp" type="image/webp">
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title.telecom">Mes Projets en Télécommunications | Luderic Brosse</title>
+  <meta name="description" content="Mes Projets en Télécommunications">
+  <meta name="author" content="Luderic BROSSE">
+  <meta name="theme-color" content="#1f242d">
+  <link rel="icon" href="logo-sm.webp" type="image/webp">
 
+  <!-- Thème posé avant l'affichage (pas de flash) + classe "js" pour les animations -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="vendor/boxicons/css/boxicons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/theme.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
 <body>
-    <section class="header">
-        <header class="header">
-      <img src="logo.webp" alt="mon logo" style="height:75px; width:75px;">
-      <a href="#" class="logo">Portfolio</a>
-      <i class='bx bx-menu' id="menu-icon"></i>
-          <nav class="navbar">
-            <a href="index.html">Accueil</a>
-            <a href="cyber.html">Cybersécurité</a>
-            <a href="dev.html">Développement</a>
-            <a href="reseaux.html">Réseaux</a>
-            <a href="telecom.html" class="active">Télécommunications</a>
-            <a href="nontech.html">Communication</a>
-            <a href="certification.html">Certifications</a>
-          </nav>
-        </header>
-      </section> 
-        <section class="contenue">
-        <br><br><br>
-        <h2 class="title-text" style="color: var(--main-color); font-size: 4rem;">Mes Projets en Télécommunications</h2>
-        </section>
-        <section class="contenue2">        
-        <div class="contenue2-txt">
-           <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Solution IoT pour Parking Intelligent (Smart City)</h3>
-           <h4>Contexte</h4>
-           <p>SAÉ Smart City : Développement d'un système de gestion de parking intelligent.</p>
-           
-           <h4>Action</h4>
-           <p>Conception de capteurs autonomes pour détecter l'occupation des places et centralisation des informations en temps réel grâce à la technologie <strong>LoRa (LPWAN)</strong>.</p>
-           <p>Compétences techniques mobilisées :</p>
-           <ul>
-               <li>Conception et prototypage de <strong>circuits électroniques</strong></li>
-               <li><strong>Intégration matérielle</strong> de modules de communication</li>
-               <li>Analyse des principes de la <strong>transmission de données</strong> sans-fil</li>
-           </ul>
-           <h4>Résultat</h4>
-           <p>Maquette fonctionnelle réalisée en équipe avec répartition des tâches techniques.</p>
-            <div class="button-container">
-                <a href="telecom_files/Projet Lora 2025.pdf" class="contenue-btn">Télécharger mon rapport</a>
-            </div>
-        </div>
-        <div class="contenue2-img">
-            <img src="telecom_files/Lora.jpg" alt="photo carte Lora" class="img-fluid">
-        </div>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
 
-      </section>
-      <section class="contenue1">
-        <div class="contenue1-img">
-            <img src="telecom_files/Cablecoaxial.png" alt="photo cable coaxial" class="img-fluid">
+  <header class="header animate-on-load">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Accueil" data-i18n-attr="aria-label:ui.home">
+        <img src="logo-sm.webp" alt="mon logo" class="header-logo-img" width="56" height="56" data-i18n-attr="alt:ui.logoAlt">
+        <span class="logo">Portfolio</span>
+      </a>
+      <nav id="navbar" class="navbar" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <a href="index.html" data-i18n="pnav.home">Accueil</a>
+        <a href="cyber.html" data-i18n="pnav.cyber">Cybersécurité</a>
+        <a href="dev.html" data-i18n="pnav.dev">Développement</a>
+        <a href="reseaux.html" data-i18n="pnav.reseaux">Réseaux</a>
+        <a href="telecom.html" class="active" aria-current="page" data-i18n="pnav.telecom">Télécommunications</a>
+        <a href="nontech.html" data-i18n="pnav.nontech">Communication</a>
+        <a href="certification.html" data-i18n="pnav.certif">Certifications</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:ui.lang">
+          <button type="button" data-lang-btn="fr" aria-pressed="true" lang="fr">FR</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
         </div>
-        <div class="contenue1-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Étude du Câble Coaxial (SAÉ 13)</h3>
-            <h4>Contexte</h4>
-            <p>SAÉ 13 : Étude des supports de transmission, spécifiquement le câble coaxial.</p>
-            <h4>Action</h4>
-            <p>Découverte du fonctionnement et des composants du câble coaxial. Réalisation de manipulations physiques pour observer l'atténuation du signal et l'adaptation d'impédance.</p>
-            <h4>Résultat</h4>
-            <p>Capacité à analyser un signal et à annuler l'écho d'un câble coaxial.</p>
-            <div class="button-container">
-                <a href="telecom_files/BR-Ludéric-2B-SAÉ13-Rapport.pdf" class="contenue-btn">Télécharger mon rapport</a>
-            </div>
-      </section>
-      <section class="contenue2">        
-        <div class="contenue2-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Capteur Connecté pour l'Agriculture (Smart Agriculture)</h3>
-            <h4>Contexte</h4>
-            <p>SAÉ : Développement d'un objet connecté autonome pour l'<strong>Agriculture Intelligente (Smart Agriculture)</strong>.</p>
-            <h4>Action</h4>
-            <p>Conception d'un capteur mesurant le taux d'humidité du sol avec transmission longue portée (une fois par heure) via le protocole <strong>LoRa (LPWAN)</strong>.</p>
-            <p>Compétences mobilisées :</p>
-            <ul>
-                <li>Prototypage de <strong>circuits électroniques</strong></li>
-                <li><strong>Intégration matérielle</strong> de modules de télécommunication</li>
-                <li>Analyse des principes de <strong>transmission sans-fil</strong></li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Capteur autonome fonctionnel respectant les contraintes énergétiques, réalisé via un fort travail en équipe.</p>
-            <div class="button-container">
-                <a href="telecom_files/Projet Lora 2024.pdf" class="contenue-btn">Télécharger mon rapport</a>
-            </div>
-        </div>
-        <div class="contenue2-img">
-            <img src="telecom_files/Lora.jpg" alt="photo carte Lora" class="img-fluid">
-        </div>
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false"
+                aria-label="Basculer le thème clair / sombre" title="Basculer le thème clair / sombre"
+                data-i18n-attr="aria-label:ui.theme;title:ui.theme">
+          <i class='bx bx-moon' aria-hidden="true"></i><i class='bx bx-sun' aria-hidden="true"></i>
+        </button>
+        <button type="button" class="icon-btn" id="menu-icon" aria-controls="navbar" aria-expanded="false"
+                aria-label="Ouvrir ou fermer le menu" data-i18n-attr="aria-label:ui.menu">
+          <i class='bx bx-menu' aria-hidden="true"></i><i class='bx bx-x' aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
 
-      </section>
-      <section class="contenue1">
-        <div class="contenue1-img">
-            <img src="telecom_files/serre.jpg" alt="photo serre" class="img-fluid">
-        </div>
-        <div class="contenue1-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Connectivité LoRa - Vanilleraie Isolée (Projet BAC)</h3>
-            <h4>Contexte</h4>
-            <p>Projet de Terminale STI2D : Connecter une vanilleraie (serre de production de vanille) située en zone blanche (sans couverture réseau).</p>
-            <h4>Action</h4>
-            <p>Déploiement de cartes <strong>LoRa</strong> pour assurer la communication. Création d'un système autonome écologiquement pour la production électrique. Développement d'une application permettant de consulter les caméras et de recevoir les alertes d'intrusion.</p>
-            <h4>Résultat</h4>
-            <p>Système de télésurveillance agricole autonome et connecté, validé par l'obtention de la note de 14/20 au Baccalauréat.</p>
-            <div class="button-container">
-                <p class="contenue-btn">Note : 14/20</p>
-            </div>
-      </section>
-      <script src="Java_ma_page.js"></script>
-      <footer class="footer">
-        <div class="footer-text">
-          <p>Copyright &copy; 2024 par Luderic BROSSE</p>
-        </div>
-      </footer>
+  <main id="main">
+    <section class="contenue page-hero">
+      <div class="container">
+        <h1 class="title-text" data-i18n="page.telecom.title">Mes Projets en Télécommunications</h1>
+      </div>
+    </section>
+
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo carte Lora" loading="lazy" src="telecom_files/Lora.webp"/></div><div class="project__body">
+<h3 data-i18n="telecom.1.title">Solution IoT pour Parking Intelligent (Smart City)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="telecom.1.p1">SAÉ Smart City : Développement d'un système de gestion de parking intelligent.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="telecom.1.p2">Conception de capteurs autonomes pour détecter l'occupation des places et centralisation des informations en temps réel grâce à la technologie <strong>LoRa (LPWAN)</strong>.</p>
+<p data-i18n="lbl.skillsTech">Compétences techniques mobilisées :</p>
+<ul>
+<li data-i18n="telecom.1.li1">Conception et prototypage de <strong>circuits électroniques</strong></li>
+<li data-i18n="telecom.1.li2"><strong>Intégration matérielle</strong> de modules de communication</li>
+<li data-i18n="telecom.1.li3">Analyse des principes de la <strong>transmission de données</strong> sans-fil</li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="telecom.1.p3">Maquette fonctionnelle réalisée en équipe avec répartition des tâches techniques.</p>
+<div class="button-container">
+<a class="btn" href="telecom_files/Projet%20Lora%202025.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-download"></i><span data-i18n="btn.report">Télécharger mon rapport</span></a>
+</div>
+</div></div></article>
+
+    <article class="project"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo cable coaxial" loading="lazy" src="telecom_files/Cablecoaxial.webp"/></div><div class="project__body">
+<h3 data-i18n="telecom.2.title">Étude du Câble Coaxial (SAÉ 13)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="telecom.2.p1">SAÉ 13 : Étude des supports de transmission, spécifiquement le câble coaxial.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="telecom.2.p2">Découverte du fonctionnement et des composants du câble coaxial. Réalisation de manipulations physiques pour observer l'atténuation du signal et l'adaptation d'impédance.</p>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="telecom.2.p3">Capacité à analyser un signal et à annuler l'écho d'un câble coaxial.</p>
+<div class="button-container">
+<a class="btn" href="telecom_files/BR-Ludéric-2B-SAÉ13-Rapport.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-download"></i><span data-i18n="btn.report">Télécharger mon rapport</span></a>
+</div>
+</div></div></article>
+
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo carte Lora" loading="lazy" src="telecom_files/Lora.webp"/></div><div class="project__body">
+<h3 data-i18n="telecom.3.title">Capteur Connecté pour l'Agriculture (Smart Agriculture)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="telecom.3.p1">SAÉ : Développement d'un objet connecté autonome pour l'<strong>Agriculture Intelligente (Smart Agriculture)</strong>.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="telecom.3.p2">Conception d'un capteur mesurant le taux d'humidité du sol avec transmission longue portée (une fois par heure) via le protocole <strong>LoRa (LPWAN)</strong>.</p>
+<p data-i18n="lbl.skills">Compétences mobilisées :</p>
+<ul>
+<li data-i18n="telecom.3.li1">Prototypage de <strong>circuits électroniques</strong></li>
+<li data-i18n="telecom.3.li2"><strong>Intégration matérielle</strong> de modules de télécommunication</li>
+<li data-i18n="telecom.3.li3">Analyse des principes de <strong>transmission sans-fil</strong></li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="telecom.3.p3">Capteur autonome fonctionnel respectant les contraintes énergétiques, réalisé via un fort travail en équipe.</p>
+<div class="button-container">
+<a class="btn" href="telecom_files/Projet%20Lora%202024.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-download"></i><span data-i18n="btn.report">Télécharger mon rapport</span></a>
+</div>
+</div></div></article>
+
+    <article class="project"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo serre" loading="lazy" src="telecom_files/serre.webp"/></div><div class="project__body">
+<h3 data-i18n="telecom.4.title">Connectivité LoRa - Vanilleraie Isolée (Projet BAC)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="telecom.4.p1">Projet de Terminale STI2D : Connecter une vanilleraie (serre de production de vanille) située en zone blanche (sans couverture réseau).</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="telecom.4.p2">Déploiement de cartes <strong>LoRa</strong> pour assurer la communication. Création d'un système autonome écologiquement pour la production électrique. Développement d'une application permettant de consulter les caméras et de recevoir les alertes d'intrusion.</p>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="telecom.4.p3">Système de télésurveillance agricole autonome et connecté, validé par l'obtention de la note de 14/20 au Baccalauréat.</p>
+<div class="button-container">
+<span class="btn btn--static"><i aria-hidden="true" class="bx bx-time-five"></i><span>Note : 14/20</span></span>
+</div>
+</div></div></article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-text">
+      <p data-i18n="footer.copy">Copyright &copy; 2024 par Luderic BROSSE</p>
+    </div>
+  </footer>
+
+  <!-- Bouton de retour en haut -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Revenir en haut" data-i18n-attr="aria-label:ui.toTop">
+    <i class='bx bx-up-arrow-alt' aria-hidden="true"></i>
+  </button>
 </body>
-
-
-
-
-
+</html>

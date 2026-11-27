@@ -1,143 +1,165 @@
-<!DOCTYPE html> 
-  <head>
-    <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Portfolio Luderic Brosse</title>
-    <!-- CSS de Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- JS de Bootstrap -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- CSS Icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <!-- CSS personnalisé -->
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <link rel="icon" href="logo.webp" type="image/webp">
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title.cyber">Mes Projets en Cybersécurité | Luderic Brosse</title>
+  <meta name="description" content="Mes Projets en Cybersécurité">
+  <meta name="author" content="Luderic BROSSE">
+  <meta name="theme-color" content="#1f242d">
+  <link rel="icon" href="logo-sm.webp" type="image/webp">
 
+  <!-- Thème posé avant l'affichage (pas de flash) + classe "js" pour les animations -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="vendor/boxicons/css/boxicons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/theme.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
 <body>
-    <section class="header">
-        <header class="header">
-      <img src="logo.webp" alt="mon logo" style="height:75px; width:75px;">
-      <a href="#" class="logo">Portfolio</a>
-      <i class='bx bx-menu' id="menu-icon"></i>
-          <nav class="navbar">
-            <a href="index.html">Accueil</a>
-            <a href="cyber.html" class="active">Cybersécurité</a>
-            <a href="dev.html">Développement</a>
-            <a href="reseaux.html">Réseaux</a>
-            <a href="telecom.html">Télécommunications</a>
-            <a href="nontech.html">Communication</a>
-            <a href="certification.html">Certifications</a>
-          </nav>
-        </header>
-      </section>
-      <section class="contenue">
-        <br><br><br>
-        <h2 class="title-text" style="color: var(--main-color); font-size: 4rem;">Mes Projets en Cybersécurité</h2>
-    </section>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
 
-    <section class="contenue2">
-      <div class="contenue2-txt">
-          <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Auditsphere : Plateforme d'Audit de Sécurité (SAÉ en cours)</h3>
-          <h4>Contexte</h4>
-          <p>Projet SAÉ à la croisée du Développement et de la Cybersécurité : Conception d'une plateforme web applicative d'audit.</p>
-          <h4>Action</h4>
-          <p>Intégration d'outils d'évaluation des vulnérabilités, gestion des politiques de sécurité et conteneurisation.</p>
-          <h4>Résultat</h4>
-          <p>Projet en cours de réalisation. Les livrables et la démonstration finale seront présentés très prochainement.</p>
-          <div class="button-container">
-              <p class="contenue-btn">Bientôt disponible</p>
-          </div>
-      </div>
-      <div class="contenue2-img">
-          <img src="cyber_files/sql.webp" alt="Auditsphere en développement" class="img-fluid" style="filter: grayscale(100%); border: 3px dashed var(--main-color);">
-      </div>
-    </section>
-
-    <section class="contenue1">
-      <div class="contenue2-img">
-          <img src="cyber_files/tunnelle.jpg" alt="photo d'un site passion" class="img-fluid">
-      </div>
-        <div class="contenue1-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Exploitation de Faille et Tunneling (SAÉ 34)</h3>
-            <h4>Contexte</h4>
-            <p>SAÉ de 2ème année : Attaque d'un site web distant via l'exploitation et la mise en place de tunnels.</p>
-            <h4>Action</h4>
-            <p>Mise en pratique d'approches de pentesting pour s'infiltrer et maintenir l'accès.</p>
-            <p>Compétences mobilisées :</p>
-            <ul>
-                <li><strong>Reconnaissance de faille</strong></li>
-                <li><strong>Intégration Web (HTML)</strong></li>
-                <li><strong>Création de tunnel</strong></li>
-                <li><strong>Création d'un "venom" spécifique</strong></li>
-                <li><strong>Création de Reverseshell</strong></li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Exploitation réussie documentée dans un rapport d'audit de sécurité complet.</p>
-        <div class="button-container">
-            <a href="cyber_files/SAE34rapport.pdf" class="contenue-btn">rapport de pentest Tunneling</a>
+  <header class="header animate-on-load">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Accueil" data-i18n-attr="aria-label:ui.home">
+        <img src="logo-sm.webp" alt="mon logo" class="header-logo-img" width="56" height="56" data-i18n-attr="alt:ui.logoAlt">
+        <span class="logo">Portfolio</span>
+      </a>
+      <nav id="navbar" class="navbar" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <a href="index.html" data-i18n="pnav.home">Accueil</a>
+        <a href="cyber.html" class="active" aria-current="page" data-i18n="pnav.cyber">Cybersécurité</a>
+        <a href="dev.html" data-i18n="pnav.dev">Développement</a>
+        <a href="reseaux.html" data-i18n="pnav.reseaux">Réseaux</a>
+        <a href="telecom.html" data-i18n="pnav.telecom">Télécommunications</a>
+        <a href="nontech.html" data-i18n="pnav.nontech">Communication</a>
+        <a href="certification.html" data-i18n="pnav.certif">Certifications</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:ui.lang">
+          <button type="button" data-lang-btn="fr" aria-pressed="true" lang="fr">FR</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
         </div>
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false"
+                aria-label="Basculer le thème clair / sombre" title="Basculer le thème clair / sombre"
+                data-i18n-attr="aria-label:ui.theme;title:ui.theme">
+          <i class='bx bx-moon' aria-hidden="true"></i><i class='bx bx-sun' aria-hidden="true"></i>
+        </button>
+        <button type="button" class="icon-btn" id="menu-icon" aria-controls="navbar" aria-expanded="false"
+                aria-label="Ouvrir ou fermer le menu" data-i18n-attr="aria-label:ui.menu">
+          <i class='bx bx-menu' aria-hidden="true"></i><i class='bx bx-x' aria-hidden="true"></i>
+        </button>
       </div>
-    </section>
-    <section class="contenue2">
-      <div class="contenue2-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Résolution de Challenge WordPress (Hack The Box)</h3>
-            <h4>Contexte</h4>
-            <p>Challenge d'entraînement sur la plateforme Hack The Box ciblant des environnements WordPress.</p>
-            <h4>Action</h4>
-            <p>Application méthodique des phases d'audit et d'exploitation de vulnérabilités web.</p>
-            <p>Compétences mobilisées :</p>
-            <ul>
-                <li><strong>Reconnaissance de faille</strong></li>
-                <li><strong>Exploitation de failles WordPress</strong></li>
-                <li><strong>Reverse engineering</strong></li>
-                <li><strong>Amélioration de shell (Privilege Escalation)</strong></li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Résolution du challenge et rédaction d'un write-up détaillant la méthode utilisée.</p>
-          <div class="button-container">
-              <a href="cyber_files/hackthebox-Rapport.pdf" class="contenue-btn">Rapport Hack the box </a>
-          </div>
-       
     </div>
-       <div class="contenue1-img">
-          <img src="cyber_files/wordpress.jpg" alt="photo d'un site passion" class="img-fluid">
-       </div>
-    </section>
-        <section class="contenue1">
-      <div class="contenue2-img">
-          <img src="cyber_files/sql.webp" alt="photo d'un site passion" class="img-fluid">
-      </div>
-      <div class="contenue1-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Initiation au Test d'Intrusion & Injection SQL</h3>
-            <h4>Contexte</h4>
-            <p>TPs d'initiation au pentest (2ème année) : Sensibilisation aux vulnérabilités applicatives majeures.</p>
-            <h4>Action</h4>
-            <p>Exploitation d'environnements vulnérables via des techniques d'injection de code et création de portes dérobées (backdoors).</p>
-            <p>Compétences mobilisées :</p>
-            <ul>
-                <li><strong>Reconnaissance de failles</strong></li>
-                <li><strong>Injection SQL (SQLi)</strong></li>
-                <li><strong>Création de Backdoor</strong></li>
-                <li><strong>Création de Reverseshell</strong></li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Assimilation pratique des vecteurs d'attaque courants et rédaction d'un rapport de validation.</p>
-        <div class="button-container">
-            <a href="cyber_files/rapport2.pdf" class="contenue-btn">rapport de pentest</a>
-        </div>
+  </header>
+
+  <main id="main">
+    <section class="contenue page-hero">
+      <div class="container">
+        <h1 class="title-text" data-i18n="page.cyber.title">Mes Projets en Cybersécurité</h1>
       </div>
     </section>
 
-<script src="Java_ma_page.js"></script>
-<br>
-<br>
-<br>
-<br>
-<br>
-<footer class="footer">
-  <div class="footer-text">
-    <p>Copyright &copy; 2024 par Luderic BROSSE</p>
-  </div>
-</footer></body>
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><img alt="Auditsphere en développement" class="is-wip" loading="lazy" src="cyber_files/sql.webp"/></div><div class="project__body">
+<h3 data-i18n="cyber.1.title">Auditsphere : Plateforme d'Audit de Sécurité (SAÉ en cours)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="cyber.1.p1">Projet SAÉ à la croisée du Développement et de la Cybersécurité : Conception d'une plateforme web applicative d'audit.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="cyber.1.p2">Intégration d'outils d'évaluation des vulnérabilités, gestion des politiques de sécurité et conteneurisation.</p>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="cyber.1.p3">Projet en cours de réalisation. Les livrables et la démonstration finale seront présentés très prochainement.</p>
+<div class="button-container">
+<span class="btn btn--static"><i aria-hidden="true" class="bx bx-time-five"></i><span data-i18n="btn.soon">Bientôt disponible</span></span>
+</div>
+</div></div></article>
 
+    <article class="project"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo d'un site passion" loading="lazy" src="cyber_files/tunnelle.webp"/></div><div class="project__body">
+<h3 data-i18n="cyber.2.title">Exploitation de Faille et Tunneling (SAÉ 34)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="cyber.2.p1">SAÉ de 2ème année : Attaque d'un site web distant via l'exploitation et la mise en place de tunnels.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="cyber.2.p2">Mise en pratique d'approches de pentesting pour s'infiltrer et maintenir l'accès.</p>
+<p data-i18n="lbl.skills">Compétences mobilisées :</p>
+<ul>
+<li data-i18n="cyber.2.li1"><strong>Reconnaissance de faille</strong></li>
+<li data-i18n="cyber.2.li2"><strong>Intégration Web (HTML)</strong></li>
+<li data-i18n="cyber.2.li3"><strong>Création de tunnel</strong></li>
+<li data-i18n="cyber.2.li4"><strong>Création d'un "venom" spécifique</strong></li>
+<li data-i18n="cyber.2.li5"><strong>Création de Reverseshell</strong></li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="cyber.2.p3">Exploitation réussie documentée dans un rapport d'audit de sécurité complet.</p>
+<div class="button-container">
+<a class="btn" href="cyber_files/SAE34rapport.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-download"></i><span>rapport de pentest Tunneling</span></a>
+</div>
+</div></div></article>
 
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo d'un site passion" loading="lazy" src="cyber_files/wordpress.webp"/></div><div class="project__body">
+<h3 data-i18n="cyber.3.title">Résolution de Challenge WordPress (Hack The Box)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="cyber.3.p1">Challenge d'entraînement sur la plateforme Hack The Box ciblant des environnements WordPress.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="cyber.3.p2">Application méthodique des phases d'audit et d'exploitation de vulnérabilités web.</p>
+<p data-i18n="lbl.skills">Compétences mobilisées :</p>
+<ul>
+<li data-i18n="cyber.3.li1"><strong>Reconnaissance de faille</strong></li>
+<li data-i18n="cyber.3.li2"><strong>Exploitation de failles WordPress</strong></li>
+<li data-i18n="cyber.3.li3"><strong>Reverse engineering</strong></li>
+<li data-i18n="cyber.3.li4"><strong>Amélioration de shell (Privilege Escalation)</strong></li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="cyber.3.p3">Résolution du challenge et rédaction d'un write-up détaillant la méthode utilisée.</p>
+<div class="button-container">
+<a class="btn" href="cyber_files/hackthebox-Rapport.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-download"></i><span>Rapport Hack the box</span></a>
+</div>
+</div></div></article>
+
+    <article class="project"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo d'un site passion" loading="lazy" src="cyber_files/sql.webp"/></div><div class="project__body">
+<h3 data-i18n="cyber.4.title">Initiation au Test d'Intrusion &amp; Injection SQL</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="cyber.4.p1">TPs d'initiation au pentest (2ème année) : Sensibilisation aux vulnérabilités applicatives majeures.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="cyber.4.p2">Exploitation d'environnements vulnérables via des techniques d'injection de code et création de portes dérobées (backdoors).</p>
+<p data-i18n="lbl.skills">Compétences mobilisées :</p>
+<ul>
+<li data-i18n="cyber.4.li1"><strong>Reconnaissance de failles</strong></li>
+<li data-i18n="cyber.4.li2"><strong>Injection SQL (SQLi)</strong></li>
+<li data-i18n="cyber.4.li3"><strong>Création de Backdoor</strong></li>
+<li data-i18n="cyber.4.li4"><strong>Création de Reverseshell</strong></li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="cyber.4.p3">Assimilation pratique des vecteurs d'attaque courants et rédaction d'un rapport de validation.</p>
+<div class="button-container">
+<a class="btn" href="cyber_files/rapport2.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-download"></i><span>rapport de pentest</span></a>
+</div>
+</div></div></article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-text">
+      <p data-i18n="footer.copy">Copyright &copy; 2024 par Luderic BROSSE</p>
+    </div>
+  </footer>
+
+  <!-- Bouton de retour en haut -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Revenir en haut" data-i18n-attr="aria-label:ui.toTop">
+    <i class='bx bx-up-arrow-alt' aria-hidden="true"></i>
+  </button>
+</body>
+</html>

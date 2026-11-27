@@ -1,202 +1,198 @@
-<!DOCTYPE html> 
-  <head>
-    <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Portfolio Luderic Brosse</title>
-    <!-- CSS de Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- JS de Bootstrap -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- CSS Icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <!-- CSS personnalisé -->
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <link rel="icon" href="logo.webp" type="image/webp">
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title.dev">Mes Projets en Développement | Luderic Brosse</title>
+  <meta name="description" content="Mes Projets en Développement">
+  <meta name="author" content="Luderic BROSSE">
+  <meta name="theme-color" content="#1f242d">
+  <link rel="icon" href="logo-sm.webp" type="image/webp">
 
+  <!-- Thème posé avant l'affichage (pas de flash) + classe "js" pour les animations -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="vendor/boxicons/css/boxicons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/theme.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
 <body>
-    <section class="header">
-        <header class="header">
-      <img src="logo.webp" alt="mon logo" style="height:75px; width:75px;">
-      <a href="#" class="logo">Portfolio</a>
-      <i class='bx bx-menu' id="menu-icon"></i>
-          <nav class="navbar">
-            <a href="index.html">Accueil</a>
-            <a href="cyber.html">Cybersécurité</a>
-            <a href="dev.html" class="active">Développement</a>
-            <a href="reseaux.html">Réseaux</a>
-            <a href="telecom.html">Télécommunications</a>
-            <a href="nontech.html">Communication</a>
-            <a href="certification.html">Certifications</a>
-          </nav>
-        </header>
-      </section>
-      <section class="contenue">
-        <br><br><br>
-        <h2 class="title-text" style="color: var(--main-color); font-size: 4rem;">Mes Projets en Développement</h2>
-    </section>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Aller au contenu</a>
+  <div class="progress" aria-hidden="true"></div>
 
-    <section class="contenue2">
-      <div class="contenue2-txt">
-          <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Auditsphere : Plateforme d'Audit de Sécurité (SAÉ en cours)</h3>
-          <h4>Contexte</h4>
-          <p>SAÉ en cours : Développement d'un site web applicatif permettant de réaliser des audits de sécurité pour les administrateurs.</p>
-          <h4>Action</h4>
-          <p>Conception Full-Stack intégrant les meilleures pratiques de développement sécurisé et l'hébergement d'infrastructures cloud/conteneurs (ex: Docker).</p>
-          <h4>Résultat</h4>
-          <p>Site en constante évolution. Les visuels finaux et les démonstrations vidéo seront fournis ultérieurement.</p>
-          <div class="button-container">
-              <p class="contenue-btn">Bientôt disponible</p>
-          </div>
-      </div>
-      <div class="contenue2-img">
-          <img src="dev_files/sitepassion.png" alt="Auditsphere en développement" class="img-fluid" style="filter: grayscale(100%); border: 3px dashed var(--main-color);">
-      </div>
-    </section>
-
-      <section class="contenue1">
-                <div class="contenue1-img style="display: flex; justify-content: center;">
-                 
-    <video src="dev_files/Vuln_Guard.mp4" autoplay loop muted playsinline class="img-fluid rounded shadow" style="max-width: 250px; width: 100%; height: auto;">
-    </video>
-                </div>
-        <div class="contenue1-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Application Android Connectée (Vuln_Guard)</h3>
-            <h4>Contexte</h4>
-            <p>Projet de 2ème année : Développement d'une <strong>application Android connectée</strong> (Vuln_Guard) reliée à un écosystème Web centralisé.</p>
-            <h4>Action</h4>
-            <p>Création d'une infrastructure applicative complète (Client, Interface Admin, Backend, BDD).</p>
-            <p>Compétences full-stack mobilisées :</p>
-            <ul>
-                <li><strong>Développement Mobile :</strong> Application Android native (Java, Android Studio).</li>
-                <li><strong>Backend PHP :</strong> API pour traiter les flux de données.</li>
-                <li><strong>Intégration Web :</strong> Interface d'administration HTML5/CSS3.</li>
-                <li><strong>Réseau & Données :</strong> Communication Java/PHP et gestion de BDD.</li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Écosystème fonctionnel permettant l'échange et la gestion de données en temps réel depuis des terminaux nomades.</p>
-      </div>
-    </section> 
-  <section class="contenue2">
-        <div class="contenue2-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Interface Web de Pilotage IoT (Projet Thalès)</h3>
-            <h4>Contexte</h4>
-            <p>Projet Thalès d'envergure : Développer une solution complète de <strong>pilotage d'objets connectés (IoT)</strong> via une interface web sécurisée.</p>
-            <h4>Action</h4>
-            <p>Implémentation de l'architecture serveur-microcontrôleur en assurant un contrôle strict des accès.</p>
-            <ul>
-                <li><strong>Contrôle Embarqué :</strong> Pilotage de capteurs matériels (Raspberry Pi Pico).</li>
-                <li><strong>Gestion de Permissions :</strong> Système d'authentification robuste (Admin/Utilisateur).</li>
-                <li><strong>Interaction :</strong> Déclenchement d'actions et remontée de données en temps réel.</li>
-                <li><strong>Administration BDD :</strong> Stockage dynamique et consultations sécurisées.</li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Livrable technique complet validant le contrôle d'équipements distants en environnement sécurisé.</p>
-          <div class="button-container">
-              <a href="dev_files/Rapportthales.pdf" class="contenue-btn">Rapport du projets Thales</a>
-          </div>
-      </div>
-        <div class="contenue2-img">
-            <img src="dev_files/logoThales.webp" alt="logo thales" class="img-fluid">
+  <header class="header animate-on-load">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Accueil" data-i18n-attr="aria-label:ui.home">
+        <img src="logo-sm.webp" alt="mon logo" class="header-logo-img" width="56" height="56" data-i18n-attr="alt:ui.logoAlt">
+        <span class="logo">Portfolio</span>
+      </a>
+      <nav id="navbar" class="navbar" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <a href="index.html" data-i18n="pnav.home">Accueil</a>
+        <a href="cyber.html" data-i18n="pnav.cyber">Cybersécurité</a>
+        <a href="dev.html" class="active" aria-current="page" data-i18n="pnav.dev">Développement</a>
+        <a href="reseaux.html" data-i18n="pnav.reseaux">Réseaux</a>
+        <a href="telecom.html" data-i18n="pnav.telecom">Télécommunications</a>
+        <a href="nontech.html" data-i18n="pnav.nontech">Communication</a>
+        <a href="certification.html" data-i18n="pnav.certif">Certifications</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:ui.lang">
+          <button type="button" data-lang-btn="fr" aria-pressed="true" lang="fr">FR</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
         </div>
-    </section>
-  
-  
-    <section class="contenue1">
-      <div class="contenue2-img">
-          <img src="dev_files/sitepassion2025.png" alt="photo d'un site passion" class="img-fluid">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-pressed="false"
+                aria-label="Basculer le thème clair / sombre" title="Basculer le thème clair / sombre"
+                data-i18n-attr="aria-label:ui.theme;title:ui.theme">
+          <i class='bx bx-moon' aria-hidden="true"></i><i class='bx bx-sun' aria-hidden="true"></i>
+        </button>
+        <button type="button" class="icon-btn" id="menu-icon" aria-controls="navbar" aria-expanded="false"
+                aria-label="Ouvrir ou fermer le menu" data-i18n-attr="aria-label:ui.menu">
+          <i class='bx bx-menu' aria-hidden="true"></i><i class='bx bx-x' aria-hidden="true"></i>
+        </button>
       </div>
-      <div class="contenue1-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Site Web Statique : La Mythologie</h3>
-            <h4>Contexte</h4>
-            <p>Projet de 1ère année en binôme : Création d'un site vitrine thématique (la mythologie).</p>
-            <h4>Action</h4>
-            <p>Conception, maquettage et développement front-end d'un site statique multi-pages.</p>
-            <p>Compétences mobilisées :</p>
-            <ul>
-                <li><strong>Intégration Web (HTML5)</strong> pour la structure.</li>
-                <li><strong>Mise en page et Style (CSS3)</strong> pour l'esthétique experte.</li>
-                <li><strong>Travail collaboratif</strong> pour la répartition des tâches.</li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Site web responsive validant les acquis de base en développement UI.</p>
-        <div class="button-container">
-            <a href="Site passion2025.html" class="contenue-btn">2eme site passion</a>
-        </div>
-      </div>
-    </section>
-    <section class="contenue2">
-      <div class="contenue2-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Site Web Vitrine : Passion E-Sport</h3>
-            <h4>Contexte</h4>
-            <p>Projet initial de 1ère année : Conception d'un site web vitrine dédié à ma passion pour l'e-sport (réalisé en binôme).</p>
-            <h4>Action</h4>
-            <p>Création d'une identité visuelle et intégration des premières pages informatives.</p>
-            <p>Compétences mobilisées :</p>
-            <ul>
-                <li><strong>Intégration Web (HTML)</strong> fondamentale.</li>
-                <li><strong>Mise en page et Style (CSS)</strong> pour les composants UI.</li>
-                <li><strong>Organisation de projet</strong> et travail d'équipe.</li>
-            </ul>
-            <h4>Résultat</h4>
-            <p>Premier projet web personnel finalisé et déployable.</p>
     </div>
-       <div class="contenue1-img">
-          <img src="dev_files/sitepassion.png" alt="photo d'un site passion" class="img-fluid">
-       </div>
-    </section>
-    <section class="contenue1">
-      <div class="contenue1-img">
-          <img src="dev_files/demineur.png" alt="developpement d'un jeu demineur " class="img-fluid">
-      </div>
-      <div class="contenue1-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Développement Logiciel : Le Démineur</h3>
-            <h4>Contexte</h4>
-            <p>Projet personnel : Développement d'un clone du Démineur par passion pour la programmation.</p>
-            <h4>Action</h4>
-            <p>Conception du moteur logique en s'appuyant sur les concepts de la <strong>Programmation Orientée Objet (POO)</strong> en Python.</p>
-            <h4>Résultat</h4>
-            <p>Jeu fonctionnel et assimilation renforcée des logiques algorithmiques.</p>          
+  </header>
+
+  <main id="main">
+    <section class="contenue page-hero">
+      <div class="container">
+        <h1 class="title-text" data-i18n="page.dev.title">Mes Projets en Développement</h1>
       </div>
     </section>
-      <section class="contenue2">
-        <div class="contenue2-txt">
-            <h3 style="color: var(--main-color); font-size: 2.5rem; margin-bottom: 1.5rem;">Modélisation Fonctionnelle : Jeu d'Échecs Complet</h3>
-            <h4>Contexte</h4>
-            <p>Projet personnel avancé : Modélisation et conception d'un jeu d'échecs complet.</p>
-            <h4>Action</h4>
-            <p>Implémentation approfondie des règles du jeu via Python (POO et algorithmique) puis adaptation en interface jouable (HTML, CSS, JavaScript Vanilla).</p>
-            <h4>Résultat</h4>
-            <p>Version web finalisée et déployée, illustrant ma capacité à concevoir une logique métier complexe.</p>
-            <div class="button-container">
-                <a href="https://ludericbrosse.github.io/chess-game/" class="contenue-btn">Jouer à la version web</a>
-            </div>
-      </div>
-        <div class="contenue2-img">
-            <video src="dev_files/echec.mp4" alt="video d'un jeu d'echec que j'ai crée " class="img-fluid" autoplay loop muted width ="1000px"  height="350px" ></video>
-        </div>
-    </section>
 
-<script src="Java_ma_page.js"></script>
-<br>
-<br>
-<br>
-<br>
-<br>
-<footer class="footer">
-  <div class="footer-text">
-    <p>Copyright &copy; 2024 par Luderic BROSSE</p>
-  </div>
-</footer></body>
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><img alt="Auditsphere en développement" class="is-wip" loading="lazy" src="dev_files/sitepassion.webp"/></div><div class="project__body">
+<h3 data-i18n="dev.1.title">Auditsphere : Plateforme d'Audit de Sécurité (SAÉ en cours)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="dev.1.p1">SAÉ en cours : Développement d'un site web applicatif permettant de réaliser des audits de sécurité pour les administrateurs.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="dev.1.p2">Conception Full-Stack intégrant les meilleures pratiques de développement sécurisé et l'hébergement d'infrastructures cloud/conteneurs (ex: Docker).</p>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="dev.1.p3">Site en constante évolution. Les visuels finaux et les démonstrations vidéo seront fournis ultérieurement.</p>
+<div class="button-container">
+<span class="btn btn--static"><i aria-hidden="true" class="bx bx-time-five"></i><span data-i18n="btn.soon">Bientôt disponible</span></span>
+</div>
+</div></div></article>
 
+    <article class="project"><div class="container project__inner section-animate"><div class="project__media"><video autoplay="" class="is-phone" loop="" muted="" playsinline="" preload="metadata" src="dev_files/Vuln_Guard.mp4"></video></div><div class="project__body">
+<h3 data-i18n="dev.2.title">Application Android Connectée (Vuln_Guard)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="dev.2.p1">Projet de 2ème année : Développement d'une <strong>application Android connectée</strong> (Vuln_Guard) reliée à un écosystème Web centralisé.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="dev.2.p2">Création d'une infrastructure applicative complète (Client, Interface Admin, Backend, BDD).</p>
+<p data-i18n="lbl.skillsFull">Compétences full-stack mobilisées :</p>
+<ul>
+<li data-i18n="dev.2.li1"><strong>Développement Mobile :</strong> Application Android native (Java, Android Studio).</li>
+<li data-i18n="dev.2.li2"><strong>Backend PHP :</strong> API pour traiter les flux de données.</li>
+<li data-i18n="dev.2.li3"><strong>Intégration Web :</strong> Interface d'administration HTML5/CSS3.</li>
+<li data-i18n="dev.2.li4"><strong>Réseau &amp; Données :</strong> Communication Java/PHP et gestion de BDD.</li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="dev.2.p3">Écosystème fonctionnel permettant l'échange et la gestion de données en temps réel depuis des terminaux nomades.</p>
+</div></div></article>
 
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><img alt="logo thales" loading="lazy" src="dev_files/logoThales.webp"/></div><div class="project__body">
+<h3 data-i18n="dev.3.title">Interface Web de Pilotage IoT (Projet Thalès)</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="dev.3.p1">Projet Thalès d'envergure : Développer une solution complète de <strong>pilotage d'objets connectés (IoT)</strong> via une interface web sécurisée.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="dev.3.p2">Implémentation de l'architecture serveur-microcontrôleur en assurant un contrôle strict des accès.</p>
+<ul>
+<li data-i18n="dev.3.li1"><strong>Contrôle Embarqué :</strong> Pilotage de capteurs matériels (Raspberry Pi Pico).</li>
+<li data-i18n="dev.3.li2"><strong>Gestion de Permissions :</strong> Système d'authentification robuste (Admin/Utilisateur).</li>
+<li data-i18n="dev.3.li3"><strong>Interaction :</strong> Déclenchement d'actions et remontée de données en temps réel.</li>
+<li data-i18n="dev.3.li4"><strong>Administration BDD :</strong> Stockage dynamique et consultations sécurisées.</li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="dev.3.p3">Livrable technique complet validant le contrôle d'équipements distants en environnement sécurisé.</p>
+<div class="button-container">
+<a class="btn" href="dev_files/Rapportthales.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-download"></i><span>Rapport du projets Thales</span></a>
+</div>
+</div></div></article>
 
+    <article class="project"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo d'un site passion" loading="lazy" src="dev_files/sitepassion2025.webp"/></div><div class="project__body">
+<h3 data-i18n="dev.4.title">Site Web Statique : La Mythologie</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="dev.4.p1">Projet de 1ère année en binôme : Création d'un site vitrine thématique (la mythologie).</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="dev.4.p2">Conception, maquettage et développement front-end d'un site statique multi-pages.</p>
+<p data-i18n="lbl.skills">Compétences mobilisées :</p>
+<ul>
+<li data-i18n="dev.4.li1"><strong>Intégration Web (HTML5)</strong> pour la structure.</li>
+<li data-i18n="dev.4.li2"><strong>Mise en page et Style (CSS3)</strong> pour l'esthétique experte.</li>
+<li data-i18n="dev.4.li3"><strong>Travail collaboratif</strong> pour la répartition des tâches.</li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="dev.4.p3">Site web responsive validant les acquis de base en développement UI.</p>
+<div class="button-container">
+<a class="btn" href="Site%20passion2025.html"><i aria-hidden="true" class="bx bx-link-external"></i><span>2eme site passion</span></a>
+</div>
+</div></div></article>
 
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><img alt="photo d'un site passion" loading="lazy" src="dev_files/sitepassion.webp"/></div><div class="project__body">
+<h3 data-i18n="dev.5.title">Site Web Vitrine : Passion E-Sport</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="dev.5.p1">Projet initial de 1ère année : Conception d'un site web vitrine dédié à ma passion pour l'e-sport (réalisé en binôme).</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="dev.5.p2">Création d'une identité visuelle et intégration des premières pages informatives.</p>
+<p data-i18n="lbl.skills">Compétences mobilisées :</p>
+<ul>
+<li data-i18n="dev.5.li1"><strong>Intégration Web (HTML)</strong> fondamentale.</li>
+<li data-i18n="dev.5.li2"><strong>Mise en page et Style (CSS)</strong> pour les composants UI.</li>
+<li data-i18n="dev.5.li3"><strong>Organisation de projet</strong> et travail d'équipe.</li>
+</ul>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="dev.5.p3">Premier projet web personnel finalisé et déployable.</p>
+</div></div></article>
 
+    <article class="project"><div class="container project__inner section-animate"><div class="project__media"><img alt="developpement d'un jeu demineur " loading="lazy" src="dev_files/demineur.webp"/></div><div class="project__body">
+<h3 data-i18n="dev.6.title">Développement Logiciel : Le Démineur</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="dev.6.p1">Projet personnel : Développement d'un clone du Démineur par passion pour la programmation.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="dev.6.p2">Conception du moteur logique en s'appuyant sur les concepts de la <strong>Programmation Orientée Objet (POO)</strong> en Python.</p>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="dev.6.p3">Jeu fonctionnel et assimilation renforcée des logiques algorithmiques.</p>
+</div></div></article>
 
+    <article class="project project--reverse"><div class="container project__inner section-animate"><div class="project__media"><video aria-label="video d'un jeu d'echec que j'ai crée " autoplay="" loop="" muted="" playsinline="" preload="metadata" src="dev_files/echec.mp4"></video></div><div class="project__body">
+<h3 data-i18n="dev.7.title">Modélisation Fonctionnelle : Jeu d'Échecs Complet</h3>
+<h4 data-i18n="lbl.context">Contexte</h4>
+<p data-i18n="dev.7.p1">Projet personnel avancé : Modélisation et conception d'un jeu d'échecs complet.</p>
+<h4 data-i18n="lbl.action">Action</h4>
+<p data-i18n="dev.7.p2">Implémentation approfondie des règles du jeu via Python (POO et algorithmique) puis adaptation en interface jouable (HTML, CSS, JavaScript Vanilla).</p>
+<h4 data-i18n="lbl.result">Résultat</h4>
+<p data-i18n="dev.7.p3">Version web finalisée et déployée, illustrant ma capacité à concevoir une logique métier complexe.</p>
+<div class="button-container">
+<a class="btn" href="https://ludericbrosse.github.io/chess-game/" rel="noopener" target="_blank"><i aria-hidden="true" class="bx bx-link-external"></i><span>Jouer à la version web</span></a>
+</div>
+</div></div></article>
+  </main>
 
+  <footer class="footer">
+    <div class="container footer-text">
+      <p data-i18n="footer.copy">Copyright &copy; 2024 par Luderic BROSSE</p>
+    </div>
+  </footer>
 
-
-
-
-
-
+  <!-- Bouton de retour en haut -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Revenir en haut" data-i18n-attr="aria-label:ui.toTop">
+    <i class='bx bx-up-arrow-alt' aria-hidden="true"></i>
+  </button>
+</body>
+</html>

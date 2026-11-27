@@ -130,6 +130,45 @@
     apply((buttons.find(b => b.classList.contains('active')) || buttons[0]).dataset.filter);
   }
 
+  /* ---------- Frise du parcours : année scolaire en cours ----------
+     L'année scolaire démarre en septembre : de sept. 2026 à août 2027 => « 2026-2027 ».
+     Chaque étape reçoit is-past / is-current / is-future selon la date du jour,
+     donc la frise se met à jour toute seule chaque rentrée. */
+  function initTimeline() {
+    const steps = $$('.timeline-content');
+    if (!steps.length) return;
+
+    const now = new Date();
+    const startYear = now.getMonth() >= 8 ? now.getFullYear() : now.getFullYear() - 1; // getMonth() : 8 = septembre
+    const BADGE = { fr: 'En cours', en: 'Current' };
+    let badge = null;
+
+    steps.forEach(step => {
+      const h3 = $('h3', step);
+      const match = h3 && h3.textContent.match(/(\d{4})\s*-\s*(\d{4})/);
+      if (!match) return;
+      const start = parseInt(match[1], 10);
+      const state = start < startYear ? 'is-past' : start === startYear ? 'is-current' : 'is-future';
+      step.classList.add(state);
+
+      if (state === 'is-current') {
+        step.setAttribute('aria-current', 'step');
+        badge = document.createElement('span');
+        badge.className = 'timeline__badge';
+        $('.content', step).prepend(badge);
+      }
+    });
+
+    // Texte du badge selon la langue active (FR/EN)
+    const setBadge = () => {
+      if (!badge) return;
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'fr';
+      badge.textContent = BADGE[lang];
+    };
+    setBadge();
+    document.addEventListener('langchange', setBadge);
+  }
+
   /* ---------- Images manquantes : remplacement propre ---------- */
   function initImageFallback() {
     const replace = img => {
@@ -164,6 +203,7 @@
     initActiveLink();
     initReveal();
     initSkillsFilter();
+    initTimeline();
     initImageFallback();
     initVideos();
   });

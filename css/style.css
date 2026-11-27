@@ -339,6 +339,43 @@ ul { padding-left: 1.2rem; }
 }
 .timeline-content .content:hover { transform: translateY(-5px); box-shadow: var(--glow); }
 .timeline-content h3 { font-size: 1.45rem; color: var(--accent); margin-bottom: .6rem; }
+
+/* États posés par js/main.js selon la date du jour */
+.timeline-content .content { position: relative; }
+.timeline-content.is-past::before { background: var(--accent); }
+.timeline-content.is-future .content { border-style: dashed; opacity: .72; }
+.timeline-content.is-future::before { border-style: dashed; box-shadow: none; }
+
+.timeline-content.is-current .content {
+  background: color-mix(in srgb, var(--accent) 14%, var(--card));
+  border-width: 3px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent), var(--glow);
+  transform: translateY(-6px);
+}
+.timeline-content.is-current .content:hover { transform: translateY(-9px); }
+.timeline-content.is-current h3 { font-size: 1.6rem; }
+.timeline-content.is-current p { color: var(--text); }
+.timeline-content.is-current::before {
+  width: 1.6rem; height: 1.6rem; top: -.18rem;
+  background: var(--accent);
+  animation: timelinePulse 2s ease-out infinite;
+}
+@keyframes timelinePulse {
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 60%, transparent); }
+  100% { box-shadow: 0 0 0 14px transparent; }
+}
+.timeline__badge {
+  position: absolute; top: 0; left: 50%; translate: -50% -50%;
+  display: inline-flex; align-items: center; gap: .35rem;
+  padding: .25rem .8rem; border-radius: 999px; white-space: nowrap;
+  background: var(--accent); color: var(--accent-ink);
+  font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+}
+.timeline__badge::before {
+  content: ""; width: .45rem; height: .45rem; border-radius: 50%;
+  background: currentColor; animation: badgeBlink 1.6s ease-in-out infinite;
+}
+@keyframes badgeBlink { 50% { opacity: .25; } }
 .timeline-content p { font-size: .93rem; color: var(--text-muted); }
 .timeline-content strong { color: var(--text); }
 
